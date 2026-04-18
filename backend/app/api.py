@@ -60,7 +60,7 @@ def update_inventory(product_id: int, product: schemas.InventoryProductCreate, u
     
     # Audit log
     audit = models.AuditLog(
-        action="UPDATE_INVENTORY",
+        action="UPDATE_INVNENTORY",
         username=username,
         role=role,
         details=f"Updated product {product.name} to {product.weight_kg}kg"
